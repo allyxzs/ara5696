@@ -1,0 +1,33 @@
+{
+ "n": 5696,
+ "name": "Emergency Kit & Family Plan Organizer",
+ "function": "emergency kit & family plan organizer with cards, collections, records and shared responsibilities",
+ "palette": "#50fa7b",
+ "layout": "shield",
+ "port": 56960,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  25.5,
+  2.55,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (emergency kit items)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"40\" width=\"72\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"#50fa7b\" stroke-width=\"6\"/><path d=\"M44 40 v-10 a16 10 0 0 1 32 0 v10 M60 54 v28 M46 68 h28\" stroke=\"#50fa7b\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
