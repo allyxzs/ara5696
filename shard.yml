@@ -1,0 +1,10 @@
+name: ara5696
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Emergency Kit & Family Plan Organizer — emergency kit & family plan organizer with cards, collections, records and shared responsibilities (ARA 5696, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5696:
+    main: src/main.cr
